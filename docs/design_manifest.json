@@ -1,0 +1,368 @@
+{
+  "document": "FitLife Fitness App",
+  "pages": {
+    "main": "35:1128",
+    "light": "0:1",
+    "thumbnail": "41:4345"
+  },
+  "cover": "41:5631",
+  "screens": [
+    {
+      "route": "splash",
+      "name": "Splash",
+      "main": "40:1148",
+      "light": "2:2014",
+      "shared": false
+    },
+    {
+      "route": "onboarding-1",
+      "name": "OnBoarding 1",
+      "main": "40:1153",
+      "light": "2:1933",
+      "shared": true
+    },
+    {
+      "route": "onboarding-2",
+      "name": "OnBoarding 2",
+      "main": "40:1162",
+      "light": "2:1960",
+      "shared": true
+    },
+    {
+      "route": "onboarding-3",
+      "name": "OnBoarding 3",
+      "main": "40:1172",
+      "light": "2:1987",
+      "shared": true
+    },
+    {
+      "route": "sign-in-empty",
+      "name": "Sign in Empty",
+      "main": "40:1197",
+      "light": "2:2019",
+      "shared": false
+    },
+    {
+      "route": "sign-in-active",
+      "name": "Sign In Active",
+      "main": "40:1238",
+      "light": "2:2051",
+      "shared": false
+    },
+    {
+      "route": "sign-up-empty",
+      "name": "Sign Up Empty",
+      "main": "40:1287",
+      "light": "2:2090",
+      "shared": false
+    },
+    {
+      "route": "sign-up-active",
+      "name": "Sign Up Active",
+      "main": "40:1344",
+      "light": "2:2138",
+      "shared": false
+    },
+    {
+      "route": "otp",
+      "name": "OTP Verfication Enter",
+      "main": "40:1412",
+      "light": "2:2196",
+      "shared": true
+    },
+    {
+      "route": "otp-entered",
+      "name": "OTP Verification Entered",
+      "main": "40:1472",
+      "light": "2:2249",
+      "shared": true
+    },
+    {
+      "route": "account-created",
+      "name": "Account Created",
+      "main": "40:1502",
+      "light": "2:2270",
+      "shared": true
+    },
+    {
+      "route": "reset-password",
+      "name": "Reset Password",
+      "main": "40:1531",
+      "light": "2:2299",
+      "shared": false
+    },
+    {
+      "route": "create-new-password",
+      "name": "Create New Password",
+      "main": "40:1677",
+      "light": "2:2436",
+      "shared": false
+    },
+    {
+      "route": "verify-your-identity",
+      "name": "Verify Your Identity",
+      "main": "40:1718",
+      "light": "2:2468",
+      "shared": true
+    },
+    {
+      "route": "recover-phone",
+      "name": "Enter Your Phone Number",
+      "main": "40:1740",
+      "light": "2:2490",
+      "shared": true
+    },
+    {
+      "route": "recover-email",
+      "name": "Enter Your Email Address",
+      "main": "40:1798",
+      "light": "2:2538",
+      "shared": true
+    },
+    {
+      "route": "create-your-pin",
+      "name": "Create Your Pin",
+      "main": "40:1945",
+      "light": "2:2676",
+      "shared": true
+    },
+    {
+      "route": "notification-success",
+      "name": "Notification Succes",
+      "main": "40:2133",
+      "light": "2:2757",
+      "shared": true
+    },
+    {
+      "route": "choose-your-avatar",
+      "name": "Choose Your Avatar",
+      "main": "40:2140",
+      "light": "2:2731",
+      "shared": true
+    },
+    {
+      "route": "birthday",
+      "name": "What is Your Birthday",
+      "main": "40:2161",
+      "light": "2:2763",
+      "shared": true
+    },
+    {
+      "route": "gender",
+      "name": "Which One are You",
+      "main": "40:2187",
+      "light": "2:2787",
+      "shared": true
+    },
+    {
+      "route": "measurements",
+      "name": "body measurements",
+      "main": "40:2205",
+      "light": "2:2802",
+      "shared": true
+    },
+    {
+      "route": "working-days",
+      "name": "Working Days",
+      "main": "40:2221",
+      "light": "2:2815",
+      "shared": true
+    },
+    {
+      "route": "fitness-goals",
+      "name": "Fitness Goals",
+      "main": "40:2236",
+      "light": "2:2829",
+      "shared": true
+    },
+    {
+      "route": "ready",
+      "name": "Ready Notification",
+      "main": "40:2262",
+      "light": "2:2855",
+      "shared": true
+    },
+    {
+      "route": "home-my-workouts",
+      "name": "Home My Workouts",
+      "main": "41:7245",
+      "light": "2:1824",
+      "shared": true
+    },
+    {
+      "route": "yoga-video",
+      "name": "Yoga Video",
+      "main": "41:7417",
+      "light": "2:3542",
+      "shared": false
+    },
+    {
+      "route": "yoga-video-comment",
+      "name": "Yoga Video Comment",
+      "main": "41:7456",
+      "light": "2:3576",
+      "shared": true
+    },
+    {
+      "route": "home-trainers",
+      "name": "Home Trainers",
+      "main": "41:7186",
+      "light": "2:1878",
+      "shared": true
+    },
+    {
+      "route": "home",
+      "name": "Home",
+      "main": "41:6931",
+      "light": "2:3311",
+      "shared": true
+    },
+    {
+      "route": "more-practice",
+      "name": "More Practice",
+      "main": "41:7047",
+      "light": "2:1756",
+      "shared": true
+    },
+    {
+      "route": "strength",
+      "name": "Strenght",
+      "main": "41:7080",
+      "light": "2:1780",
+      "shared": true
+    },
+    {
+      "route": "search",
+      "name": "Search",
+      "main": "41:7132",
+      "light": "17:9545",
+      "shared": false
+    },
+    {
+      "route": "trainer-profile",
+      "name": "Trainer Profile",
+      "main": "41:7303",
+      "light": "2:3614",
+      "shared": false
+    },
+    {
+      "route": "detail-class",
+      "name": "Detail Class",
+      "main": "41:7360",
+      "light": "2:3485",
+      "shared": true
+    },
+    {
+      "route": "chat-with-friend",
+      "name": "Chat With Friend",
+      "main": "40:2896",
+      "light": "2:2870",
+      "shared": true
+    },
+    {
+      "route": "chat-typing",
+      "name": "Chat Typing",
+      "main": "40:2975",
+      "light": "2:2935",
+      "shared": true
+    },
+    {
+      "route": "chat-upload-photo",
+      "name": "Chat Upload Photo",
+      "main": "40:3184",
+      "light": "2:3011",
+      "shared": true
+    },
+    {
+      "route": "calling",
+      "name": "Calling",
+      "main": "40:3285",
+      "light": "2:3098",
+      "shared": true
+    },
+    {
+      "route": "display-mode",
+      "name": "Display Mode",
+      "main": "40:3304",
+      "light": "2:3200",
+      "shared": true
+    },
+    {
+      "route": "select-gym",
+      "name": "Select Gym",
+      "main": "40:3498",
+      "light": "2:3679",
+      "shared": true
+    },
+    {
+      "route": "schedule",
+      "name": "Schedule",
+      "main": "40:3540",
+      "light": "2:3786",
+      "shared": true
+    },
+    {
+      "route": "reservation",
+      "name": "Reservation",
+      "main": "40:3625",
+      "light": "2:3776",
+      "shared": true
+    },
+    {
+      "route": "payment-confirmation",
+      "name": "Payment Confirmation",
+      "main": "40:3673",
+      "light": "2:3718",
+      "shared": true
+    },
+    {
+      "route": "profile",
+      "name": "Profile",
+      "main": "40:3754",
+      "light": "2:3942",
+      "shared": true
+    },
+    {
+      "route": "profile-statistic",
+      "name": "Profile Statistic",
+      "main": "40:3857",
+      "light": "2:3896",
+      "shared": true
+    },
+    {
+      "route": "profile-edit",
+      "name": "Profile Edit",
+      "main": "40:3919",
+      "light": "2:3858",
+      "shared": true
+    },
+    {
+      "route": "settings",
+      "name": "Settings",
+      "main": "40:3962",
+      "light": "2:4135",
+      "shared": true
+    },
+    {
+      "route": "language-edit",
+      "name": "Language Edit",
+      "main": "40:4024",
+      "light": "2:4102",
+      "shared": false
+    },
+    {
+      "route": "faq",
+      "name": "FAQ",
+      "main": "40:4069",
+      "light": "2:4077",
+      "shared": false
+    },
+    {
+      "route": "blog-and-article",
+      "name": "Blog And Article",
+      "main": "40:4105",
+      "light": "2:4027",
+      "shared": false
+    }
+  ]
+}
